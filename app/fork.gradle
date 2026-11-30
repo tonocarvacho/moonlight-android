@@ -48,10 +48,15 @@ android {
     }
 }
 
-// Every CI build must have a higher versionCode than the last, or Android
-// refuses the update. Upstream's code x 1000 + the run number keeps rising
-// across both our builds and upstream version bumps.
 androidComponents {
+    // Fork-only manifest entries (the stream link), merged into every build.
+    onVariants(selector().all()) { variant ->
+        variant.sources.manifests.addStaticManifestFile('src/fork/AndroidManifest.xml')
+    }
+
+    // Every CI build must have a higher versionCode than the last, or Android
+    // refuses the update. Upstream's code x 1000 + the run number keeps rising
+    // across both our builds and upstream version bumps.
     onVariants(selector().withBuildType('release')) { variant ->
         variant.outputs.each { output ->
             output.versionCode.set(output.versionCode.get() * 1000 + build)

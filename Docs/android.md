@@ -13,12 +13,14 @@ Fork of [moonlight-stream/moonlight-android](https://github.com/moonlight-stream
 Fork features: [hotkey overlay](hotkeys.md) (desktop hotkeys beside the stream, editable in-stream, portrait mode; portrait shows hotkeys, landscape the on-screen controller),
 [in-app updates](updates.md) (the app updates itself from GitHub releases;
 check-for-updates button in the PC list header),
-[stream zoom](zoom.md) (pinch to zoom the stream, two-finger drag to move it).
+[stream zoom](zoom.md) (pinch to zoom the stream, two-finger drag to move it),
+[stream link](stream-link.md) (`moonlightfork://stream` starts the desktop stream from another app).
 
 ## Fork changes live in `app/fork.gradle`
 
 `app/build.gradle` stays upstream's file plus one `apply from: "fork.gradle"`
 line, so `git merge upstream/master` rarely conflicts. `fork.gradle` sets:
+- the fork-only manifest `app/src/fork/AndroidManifest.xml`, merged into every build,
 - the application id (upstream asks forks not to ship `com.limelight`),
 - release signing from env vars (unsigned when `KEYSTORE_FILE` is unset),
 - versionCode = upstream code x 1000 + CI run number (always increasing),
