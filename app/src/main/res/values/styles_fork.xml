@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Fork-only styles (hotkey editor, Docs/hotkeys.md), kept apart from upstream's styles.xml. -->
+<!-- Fork-only styles (hotkey editor: Docs/hotkeys.md, stream link: Docs/stream-link.md),
+     kept apart from upstream's styles.xml. -->
 <resources>
     <color name="hotkey_editor_bg">#22232E</color>
     <style name="HotkeyEditorTheme" parent="android:Theme.Material.NoActionBar.Fullscreen">
@@ -11,5 +12,14 @@
 
     <style name="HotkeyDialogTheme" parent="android:Theme.Material.Dialog.Alert">
         <item name="android:colorAccent">#BD93F9</item>
+    </style>
+
+    <!-- The stream link's screen: see-through, only its spinner shows -->
+    <style name="StreamLinkTheme" parent="AppTheme">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
     </style>
 </resources>

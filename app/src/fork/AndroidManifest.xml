@@ -2,16 +2,20 @@
 <!-- Fork-only entries for every build, merged by app/fork.gradle so upstream's
      manifest stays untouched. Stream link: Docs/stream-link.md -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The stream link turns Tailscale on and off (Android 11+ package visibility) -->
+    <queries>
+        <package android:name="com.tailscale.ipn" />
+    </queries>
+
     <application>
         <!-- moonlightfork://stream: starts the stream (from the notes app's ☰).
-             Its own task affinity and no UI: it only hands over and finishes. -->
+             Its own task affinity, see-through: only a spinner while Tailscale connects. -->
         <activity
             android:name="com.limelight.streamlink.StreamLink"
             android:exported="true"
-            android:noHistory="true"
             android:excludeFromRecents="true"
             android:taskAffinity=""
-            android:theme="@android:style/Theme.NoDisplay">
+            android:theme="@style/StreamLinkTheme">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />

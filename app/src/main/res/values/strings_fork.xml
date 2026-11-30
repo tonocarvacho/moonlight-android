@@ -46,4 +46,7 @@
     <!-- Stream zoom (Docs/zoom.md) -->
     <string name="title_checkbox_stream_zoom">Pinch to zoom the stream</string>
     <string name="summary_checkbox_stream_zoom">Two fingers: pinch to zoom in or out, drag to move the zoomed stream. Two-finger scroll still works when not zoomed in</string>
+
+    <string name="streamlink_tailscale_title">Connecting Tailscale</string>
+    <string name="streamlink_tailscale_message">Turning on Tailscale to reach your PC…</string>
 </resources>
