@@ -2,6 +2,7 @@
 @~/dev/notes/agentic-os/claude/core/docs.md
 @~/dev/notes/agentic-os/claude/core/methodology.md
 @~/dev/notes/agentic-os/claude/core/git.md
+@~/dev/notes/agentic-os/claude/core/tracking.md
 
 # project
 
@@ -16,3 +17,4 @@ Fedora/NVIDIA (GTX 960, X11) PC to a Samsung S24.
 - fork-only manifest entries go in app/src/fork/AndroidManifest.xml
 - keep fork-only build settings in app/fork.gradle; keep upstream files'
   diffs small so `git merge upstream/master` stays easy
+- tracking notes (todo, backlog, bug report, done): `~/dev/notes/agentic-os/projects/moonlight-android/`
