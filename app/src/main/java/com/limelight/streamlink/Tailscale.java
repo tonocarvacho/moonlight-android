@@ -12,7 +12,7 @@ import android.net.NetworkCapabilities;
 
 /**
  * Turns the Tailscale app's VPN on and off through its automation entry points
- * (the same ones Tasker and Samsung Routines use). Docs/stream-link.md
+ * (the same ones Tasker and Samsung Routines use).
  */
 final class Tailscale {
     private static final String PACKAGE = "com.tailscale.ipn";

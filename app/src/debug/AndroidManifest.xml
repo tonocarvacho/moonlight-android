@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Debug builds only: hotkey overlay preview (Docs/hotkeys.md) -->
+<!-- Debug builds only: hotkey overlay preview -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application>
         <activity

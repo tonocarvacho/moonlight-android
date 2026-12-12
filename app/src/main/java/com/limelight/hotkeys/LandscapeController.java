@@ -5,7 +5,7 @@ import android.content.SharedPreferences;
 import android.preference.PreferenceManager;
 
 /**
- * Fork (Docs/hotkeys.md): upstream's "Show on-screen controls" setting, which
+ * Fork: upstream's "Show on-screen controls" setting, which
  * the hotkey editor can switch during a stream. With the hotkey overlay on,
  * the controller is only shown in landscape and the hotkeys only in portrait;
  * with the controller off the hotkeys show in both.

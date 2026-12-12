@@ -5,7 +5,7 @@ import android.content.pm.ActivityInfo;
 import android.preference.PreferenceManager;
 
 /**
- * Screen rotation while streaming (fork, Docs/hotkeys.md). Upstream always
+ * Screen rotation while streaming (fork). Upstream always
  * locks phones to landscape; with the hotkey overlay on, portrait is allowed
  * too: the stream goes in one half of the screen and the keys in the other.
  */

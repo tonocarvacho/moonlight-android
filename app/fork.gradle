@@ -1,6 +1,5 @@
 // Fork-specific build settings, applied at the end of build.gradle.
 // Kept in their own file so merging upstream Moonlight stays conflict-free.
-// Docs: Docs/android.md
 
 // Own application id: installs next to the official Moonlight, and keeps
 // our crashes out of upstream's Play Console (see the note in build.gradle).

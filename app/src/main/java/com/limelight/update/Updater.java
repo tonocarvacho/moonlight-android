@@ -48,7 +48,7 @@ import okhttp3.Response;
 import okhttp3.ResponseBody;
 
 /**
- * In-app updates for the fork (Docs/updates.md). CI publishes update.json
+ * In-app updates for the fork. CI publishes update.json
  * next to moonlight.apk on the latest GitHub release; this checks it,
  * downloads the APK, verifies its SHA-256 and installs it over the running
  * app with PackageInstaller, so settings and PC pairings are kept.

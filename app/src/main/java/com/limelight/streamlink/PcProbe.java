@@ -14,7 +14,7 @@ import java.util.concurrent.TimeUnit;
  * Waits until the PC answers on one of its saved addresses. Right after
  * Tailscale connects, the tunnel to the PC is still being set up: probing
  * first sets it up and keeps Moonlight's first poll from calling the PC
- * offline. Docs/stream-link.md
+ * offline.
  */
 final class PcProbe {
     private static final int TRY_MS = 1500;

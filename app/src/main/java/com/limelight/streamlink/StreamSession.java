@@ -16,7 +16,7 @@ import com.limelight.Game;
  * its screens is (back to the notes app, home, another app), it ends it all:
  * quits the app on the PC (the session, not just the stream), turns Tailscale
  * off if the link turned it on, and closes Moonlight (gone from recents).
- * Watches activities only: upstream's Game is untouched. Docs/stream-link.md
+ * Watches activities only: upstream's Game is untouched.
  */
 final class StreamSession implements Application.ActivityLifecycleCallbacks {
     private static StreamSession current;

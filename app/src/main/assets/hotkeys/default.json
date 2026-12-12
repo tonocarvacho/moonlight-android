@@ -1,5 +1,5 @@
 {
-  "_doc": "Hotkey overlay layout. Five sections of keys (1 = right bar, 2 = left bar, 3-5 empty), each filled bottom-up; section 0 = hidden. Format: Docs/hotkeys.md",
+  "_doc": "Hotkey overlay layout. Five sections of keys (1 = right bar, 2 = left bar, 3-5 empty), each filled bottom-up; section 0 = hidden.",
   "version": 3,
   "sections": [{"cols": 2}, {"cols": 2}, {"cols": 2}, {"cols": 2}, {"cols": 2}],
   "buttons": [

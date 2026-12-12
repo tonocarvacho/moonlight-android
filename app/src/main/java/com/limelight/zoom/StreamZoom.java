@@ -13,7 +13,7 @@ import android.view.animation.DecelerateInterpolator;
 
 /**
  * Two-finger pinch zoom and pan of the stream, like a video player
- * (Docs/zoom.md). The zoom is a scale about a pivot set on the stream view
+ * The zoom is a scale about a pivot set on the stream view
  * itself (no translation, so Game's getX()-based offsets stay right). The
  * whole screen (the stream's parent) is the viewport: the zoomed video can
  * grow into the bars / key area. Along an axis where it is bigger than the

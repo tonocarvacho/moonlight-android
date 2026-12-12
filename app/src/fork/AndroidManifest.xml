@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Fork-only entries for every build, merged by app/fork.gradle so upstream's
-     manifest stays untouched. Stream link: Docs/stream-link.md -->
+     manifest stays untouched.-->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- The stream link turns Tailscale on and off (Android 11+ package visibility) -->
     <queries>

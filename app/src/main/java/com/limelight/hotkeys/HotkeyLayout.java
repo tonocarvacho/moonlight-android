@@ -29,7 +29,6 @@ import java.util.Set;
  * keys the user can move anywhere on screen; its buttons fill it bottom-up,
  * {@code cols} keys per row. Parsed from JSON (assets/hotkeys/default.json,
  * or the user's hotkeys.json written by the in-stream editor). Format:
- * Docs/hotkeys.md.
  */
 final class HotkeyLayout {
     static final String ASSET = "hotkeys/default.json";
@@ -339,7 +338,7 @@ final class HotkeyLayout {
     String toJson() {
         try {
             JSONObject root = new JSONObject();
-            root.put("_doc", "Hotkey overlay layout, written by the in-stream editor. Format: Docs/hotkeys.md");
+            root.put("_doc", "Hotkey overlay layout, written by the in-stream editor.");
             root.put("version", VERSION);
             JSONArray sections = new JSONArray();
             for (int c : cols) {

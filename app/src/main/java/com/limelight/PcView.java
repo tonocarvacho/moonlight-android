@@ -170,9 +170,9 @@ public class PcView extends Activity implements AdapterFragmentCallbacks {
             helpButton.setVisibility(View.GONE);
         }
 
-        // Fork: check for updates button (Docs/updates.md)
+        // Fork: check for updates button
         Updater.setupButton(this, findViewById(R.id.checkUpdatesButton));
-        // Fork: on-screen controller on by default (Docs/hotkeys.md)
+        // Fork: on-screen controller on by default
         LandscapeController.applyDefault(this);
 
         getFragmentManager().beginTransaction()

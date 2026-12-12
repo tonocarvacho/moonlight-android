@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Fork-only styles (hotkey editor: Docs/hotkeys.md, stream link: Docs/stream-link.md),
+<!-- Fork-only styles (hotkey editor, stream link),
      kept apart from upstream's styles.xml. -->
 <resources>
     <color name="hotkey_editor_bg">#22232E</color>

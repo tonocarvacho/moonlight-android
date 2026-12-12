@@ -30,7 +30,7 @@ import java.util.ArrayDeque;
  * key packet shown on screen and logged (tag "HotkeyPreview"). For trying
  * layouts without a PC (turns to portrait like a real stream). The fake
  * stream is a SurfaceView like the real one, with the two-finger zoom
- * (Docs/zoom.md); a one-finger tap logs the video point under it. Like Game,
+ * a one-finger tap logs the video point under it. Like Game,
  * landscape hides the keys while the on-screen controller is on (⚙ switch).
  *   adb shell am start -n com.tonycgames.moonlight.debug/com.limelight.hotkeys.HotkeyPreviewActivity
  */

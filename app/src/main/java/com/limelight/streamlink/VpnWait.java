@@ -8,7 +8,7 @@ import android.net.NetworkRequest;
 import android.os.Handler;
 import android.os.Looper;
 
-/** Waits for a VPN (Tailscale) to come up. Docs/stream-link.md */
+/** Waits for a VPN (Tailscale) to come up.*/
 final class VpnWait extends ConnectivityManager.NetworkCallback {
     private final Handler main = new Handler(Looper.getMainLooper());
     private final ConnectivityManager cm;

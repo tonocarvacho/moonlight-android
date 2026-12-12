@@ -81,7 +81,7 @@
         android:src="@drawable/ic_add"
         style="?android:attr/borderlessButtonStyle"/>
 
-    <!-- Fork: check for updates (Docs/updates.md) -->
+    <!-- Fork: check for updates -->
     <ImageButton
         android:id="@+id/checkUpdatesButton"
         android:layout_width="70dp"

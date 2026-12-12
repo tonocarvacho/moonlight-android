@@ -38,7 +38,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * Translucent desktop hotkeys over the stream (fork feature, Docs/hotkeys.md).
+ * Translucent desktop hotkeys over the stream (fork feature).
  *
  * Buttons live in {@link HotkeyLayout#SECTIONS} sections, each a block of
  * keys filled bottom-up. By default section 1 sits in the right letterbox

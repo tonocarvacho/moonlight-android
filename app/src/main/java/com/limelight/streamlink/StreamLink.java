@@ -19,7 +19,7 @@ import com.limelight.utils.SpinnerDialog;
  * Other apps (the notes app's ☰ → Stream PC) open it. It turns Tailscale on
  * when it's off and waits for the PC, then hands over to ShortcutTrampoline,
  * which polls the PC and starts the stream like a home screen shortcut does.
- * StreamSession ends it all when Moonlight leaves the screen. Docs/stream-link.md
+ * StreamSession ends it all when Moonlight leaves the screen.
  */
 public class StreamLink extends Activity {
     private static final String DEFAULT_APP = "Desktop"; // Sunshine's: the whole desktop

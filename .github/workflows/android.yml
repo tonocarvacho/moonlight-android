@@ -1,13 +1,12 @@
 # Builds the signed release APK of the fork and publishes it as a GitHub
 # Release; the newest one is always at
 # https://github.com/tonocarvacho/moonlight-android/releases/latest/download/moonlight.apk
-# Docs: Docs/android.md
 name: Android
 
 on:
   push:
     branches: [master]
-    paths-ignore: ['Docs/**', '**.md', 'store-assets/**', 'fastlane/**']
+    paths-ignore: ['**.md', 'store-assets/**', 'fastlane/**']
   workflow_dispatch:
 
 concurrency:
@@ -59,7 +58,7 @@ jobs:
           "$apksigner" verify --print-certs "$APK" | grep -q 'CN=Moonlight Fork'
 
       - name: Publish the release
-        # update.json drives the in-app updater (Docs/updates.md)
+        # update.json drives the in-app updater
         run: |
           meta=app/build/outputs/apk/nonRoot/release/output-metadata.json
           code=$(jq -r '.elements[0].versionCode' "$meta")

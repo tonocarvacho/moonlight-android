@@ -112,7 +112,7 @@ public class AbsoluteTouchContext implements TouchContext {
         // Normalize these to the view size. We can't just drop them because we won't always get an event
         // right at the boundary of the view, so dropping them would result in our cursor never really
         // reaching the sides of the screen.
-        // Fork: the video point under a zoomed stream (Docs/zoom.md)
+        // Fork: the video point under a zoomed stream
         eventX = (int) StreamZoom.toVideoX(targetView, eventX);
         eventY = (int) StreamZoom.toVideoY(targetView, eventY);
 

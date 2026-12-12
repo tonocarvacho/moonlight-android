@@ -134,7 +134,7 @@
             android:title="@string/title_checkbox_touchscreen_trackpad"
             android:summary="@string/summary_checkbox_touchscreen_trackpad"
             android:defaultValue="true" />
-        <!-- Fork: pinch zoom (Docs/zoom.md) -->
+        <!-- Fork: pinch zoom -->
         <CheckBoxPreference
             android:key="checkbox_stream_zoom"
             android:title="@string/title_checkbox_stream_zoom"
@@ -199,7 +199,7 @@
             />
 
     </PreferenceCategory>
-    <!-- Fork: hotkey overlay (Docs/hotkeys.md) -->
+    <!-- Fork: hotkey overlay -->
     <PreferenceCategory android:title="@string/category_hotkey_overlay"
         android:key="category_hotkey_overlay">
         <CheckBoxPreference
@@ -227,7 +227,7 @@
             android:summary="@string/summary_stream_rotation"
             android:title="@string/title_stream_rotation" />
     </PreferenceCategory>
-    <!-- Fork: in-app updates (Docs/updates.md) -->
+    <!-- Fork: in-app updates -->
     <PreferenceCategory android:title="@string/category_updates"
         android:key="category_updates">
         <com.limelight.update.CheckUpdatesPreference

@@ -527,7 +527,7 @@ public class Game extends Activity implements SurfaceHolder.Callback,
                 (keyMap, direction, modifiers) -> conn.sendKeyboardInput(keyMap, direction, modifiers, (byte)0),
                 this::toggleKeyboard);
         if (hotkeyOverlay != null) {
-            // Fork: the hotkey editor can switch the on-screen controller (Docs/hotkeys.md)
+            // Fork: the hotkey editor can switch the on-screen controller
             controllerSwitch = (prefs, key) -> {
                 if (LandscapeController.PREF.equals(key)) {
                     setOnscreenController(prefs.getBoolean(key, true));
@@ -537,7 +537,7 @@ public class Game extends Activity implements SurfaceHolder.Callback,
         }
         updateTouchOverlays();
 
-        // Fork: two-finger pinch zoom and pan of the stream (Docs/zoom.md)
+        // Fork: two-finger pinch zoom and pan of the stream
         streamZoom = StreamZoom.create(this, streamView, () -> {
             for (TouchContext context : touchContextMap) {
                 context.cancelTouch();
@@ -601,12 +601,12 @@ public class Game extends Activity implements SurfaceHolder.Callback,
         }
         else {
             // For regular displays, we always request landscape
-            // Fork: unless portrait is allowed for the hotkey overlay (Docs/hotkeys.md)
+            // Fork: unless portrait is allowed for the hotkey overlay
             setRequestedOrientation(StreamRotation.requested(this));
         }
     }
 
-    // Fork (Docs/hotkeys.md): with the hotkey overlay, portrait shows the hotkeys and
+    // Fork: with the hotkey overlay, portrait shows the hotkeys and
     // landscape the on-screen controller, or the hotkeys when the controller is off.
     private void updateTouchOverlays() {
         if (isHidingOverlays || hotkeyOverlay == null) {
@@ -1655,7 +1655,7 @@ public class Game extends Activity implements SurfaceHolder.Callback,
             normalizedX -= streamView.getX();
             normalizedY -= streamView.getY();
 
-            // Fork: the video point under a zoomed stream (Docs/zoom.md)
+            // Fork: the video point under a zoomed stream
             normalizedX = StreamZoom.toVideoX(streamView, normalizedX);
             normalizedY = StreamZoom.toVideoY(streamView, normalizedY);
         }
@@ -2295,7 +2295,7 @@ public class Game extends Activity implements SurfaceHolder.Callback,
         // right at the boundary of the view, so dropping them would result in our cursor never really
         // reaching the sides of the screen.
         if (touchedView != streamView) {
-            // Fork: the video point under a zoomed stream (Docs/zoom.md)
+            // Fork: the video point under a zoomed stream
             eventX = StreamZoom.toVideoX(streamView, eventX);
             eventY = StreamZoom.toVideoY(streamView, eventY);
         }
